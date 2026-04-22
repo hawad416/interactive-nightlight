@@ -1,4 +1,4 @@
-# 📺 iGLow: An Interactive LED Night Light
+# 📺 iGlow: An Interactive LED Night Light
 
 A retro TV / iMac-inspired interactive night light built with Arduino Leonardo! 
 
