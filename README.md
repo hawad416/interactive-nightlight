@@ -41,7 +41,7 @@ A ding sound plays when switching songs.
 | RGB LED Green | Pin 3 |
 | RGB LED Common Cathode | GND |
 | Mode Button | A1 |
-| Scene Button (copper wire) | A0 |
+| Scene Button (Switches scene (color) while on mode 1 between 3 colors) | A0 |
 | Potentiometer (wiper) | A3 |
 | Photocell | A2 |
 | Graphite Slider | A4 |
