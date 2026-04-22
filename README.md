@@ -12,7 +12,6 @@ Press the mode button on top of the TV to cycle through 3 modes. Each mode offer
 
 ---
 
-<img width="698" height="403" alt="Screenshot 2026-04-22 at 2 59 50 AM" src="https://github.com/user-attachments/assets/15649a6e-f3fb-4f67-bdf8-138464c6d7cb" />
 <img width="730" height="401" alt="Screenshot 2026-04-22 at 2 59 32 AM" src="https://github.com/user-attachments/assets/b7f2f6cc-e702-4b2a-b1e1-405d6f5c939d" />
 <img width="735" height="396" alt="Screenshot 2026-04-22 at 2 59 10 AM" src="https://github.com/user-attachments/assets/11780804-c97a-4d24-b83e-a980282c9814" />
 <img width="730" height="403" alt="Screenshot 2026-04-22 at 2 58 59 AM" src="https://github.com/user-attachments/assets/490f3f38-142e-417f-9efa-4349ba3df31b" />
