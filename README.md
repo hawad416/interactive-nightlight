@@ -1,0 +1,70 @@
+# 📺 iGLow: An Interactive LED Night Light
+
+A retro TV / iMac-inspired interactive night light built with Arduino Leonardo! 
+
+## Demo
+
+Press the mode button on top of the TV to cycle through 3 modes. Each mode offers a unique lighting and interaction experience.
+
+---
+
+## Modes
+
+### Mode 1 — Color Scenes (Photocell)
+The RGB LED crossfades through 3 curated color scenes. Brightness is **inversely proportional** to ambient light — the darker the room, the brighter the LED.
+
+- Press the **scene button (A0)** to switch between scenes:
+  - 🌸 Rose Pink
+  - 🌅 Sunset (orange → red)
+  - 🌿 Greenery (green tones)
+
+### Mode 2 — Graphite Antenna Dimmer
+Slide the paper clip along the graphite-coated cardstock antenna on the side of the TV to dim or brighten the LED. A lo-fi resistive sensor inspired by pencil-on-paper conductivity.
+
+### Mode 3 — Music Player
+Rotate the potentiometer knob to select one of 3 songs played on the piezo buzzer. The RGB LED crossfades through colors while the music plays.
+
+- **Left** — Never Gonna Give You Up (Rick Astley)
+- **Middle** — Zelda's Lullaby
+- **Right** — Memories (Maroon 5)
+
+A ding sound plays when switching songs.
+
+---
+
+## Hardware
+
+| Component | Pin |
+|-----------|-----|
+| RGB LED Red | Pin 6 |
+| RGB LED Blue | Pin 5 |
+| RGB LED Green | Pin 3 |
+| RGB LED Common Cathode | GND |
+| Mode Button | A1 |
+| Scene Button (copper wire) | A0 |
+| Potentiometer (wiper) | A3 |
+| Photocell | A2 |
+| Graphite Slider | A4 |
+| Piezo Buzzer | Pin 9 |
+
+---
+
+## Physical Build
+
+- Cardboard iMac-inspired enclosure
+- Tracing paper screen for light diffusion
+- Graphite-coated cardstock antenna on the side
+- Mode button mounted on top of the box
+- Potentiometer knob on the side
+
+---
+
+## AI Usage
+
+Claude was used throughout this project for:
+- Circuit debugging and wiring guidance
+- (Some) Arduino code generation and iteration
+- Learning electronics concepts more in depth (Ohm's Law, voltage dividers, PWM, pull-up resistors)
+- Debugging specific issues (floating pins, timer conflicts, analog input calibration)
+
+---
