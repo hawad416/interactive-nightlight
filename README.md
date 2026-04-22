@@ -2,6 +2,9 @@
 
 A retro TV / iMac-inspired interactive night light built with Arduino Leonardo! 
 
+<img width="1691" height="926" alt="Screenshot 2026-04-22 at 2 57 59 AM" src="https://github.com/user-attachments/assets/9f14203c-f5a6-45fd-bcf3-ad241dc00525" />
+
+
 ## Demo
 
 Press the mode button on top of the TV to cycle through 3 modes. Each mode offers a unique lighting and interaction experience.
